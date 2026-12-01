@@ -3,7 +3,7 @@ export const OWNER = {
   name: "Raúl Arribas Canalejo",
   nif: "02798518Q",
   address: "28017 Madrid (España)",
-  email: "emerappcontact@gmail.com",
+  email: "contacto@emerapp.es",
 } as const;
 
 export const LEGAL_UPDATED = "13 de noviembre de 2026";
